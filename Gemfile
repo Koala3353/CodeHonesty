@@ -26,7 +26,7 @@ gem "bcrypt", "~> 3.1.7"
 gem "tzinfo-data", platforms: %i[ windows jruby ]
 
 # Use GoodJob for background job processing (database-backed Active Job adapter)
-gem "good_job", "~> 4.0"
+gem "good_job", "~> 4.13"
 
 # Use SolidCache for database-backed caching
 gem "solid_cache"
